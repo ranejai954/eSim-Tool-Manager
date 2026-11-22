@@ -54,7 +54,7 @@ eSim-Tool-Manager/
 
 - Python 3.10 or newer
 - Git (optional for running the application, required for repository operations)
-- Windows, with other operating systems potentially requiring configuration adjustments
+- Windows (primary target), with Linux/macOS supported via configuration adjustments
 
 The prototype uses Python standard-library modules for its core functionality.
 
@@ -67,24 +67,28 @@ git clone https://github.com/ranejai954/eSim-Tool-Manager.git
 cd eSim-Tool-Manager
 ```
 
-Create a virtual environment:
+Create and activate a virtual environment:
 
-```bash
-python -m venv .venv
-```
+- **Windows (PowerShell):**
+  ```powershell
+  python -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  ```
 
-Activate it on Windows PowerShell:
+- **Linux / macOS:**
+  ```bash
+  python3 -m venv .venv
+  source .venv/bin/activate
+  ```
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+*(Note: This project relies strictly on Python's built-in standard library, so no external third-party packages need to be installed from `requirements.txt`.)*
 
 ## Running the Application
 
 Execute the following command from the project root:
 
 ```bash
-python .\src\tool_manager.py
+python src/tool_manager.py
 ```
 
 ## CLI Menu
