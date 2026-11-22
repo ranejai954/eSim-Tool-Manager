@@ -63,7 +63,7 @@ The prototype uses Python standard-library modules for its core functionality.
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/eSim-Tool-Manager.git
+git clone https://github.com/ranejai954/eSim-Tool-Manager.git
 cd eSim-Tool-Manager
 ```
 
