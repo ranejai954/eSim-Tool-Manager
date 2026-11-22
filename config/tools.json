@@ -1,0 +1,38 @@
+
+{
+  "KiCad": {
+    "executables": ["kicad-cli.exe", "kicad-cli"],
+    "version_args": ["version"],
+    "search_directories": [
+      "C:\\Program Files\\KiCad",
+      "C:\\Program Files (x86)\\KiCad"
+    ],
+    "download_url": "https://www.kicad.org/download/windows/"
+  },
+  "Ngspice": {
+    "executables": ["ngspice.exe", "ngspice"],
+    "version_args": ["-v"],
+    "search_directories": [
+      "C:\\Program Files\\ngspice",
+      "C:\\Program Files\\Ngspice",
+      "C:\\Program Files (x86)\\ngspice",
+      "C:\\Program Files (x86)\\Ngspice"
+    ],
+    "download_url": "https://ngspice.sourceforge.io/download.html"
+  },
+  "Python": {
+    "executables": ["python.exe", "python"],
+    "version_args": ["--version"],
+    "search_directories": [],
+    "download_url": "https://www.python.org/downloads/"
+  },
+  "Git": {
+    "executables": ["git.exe", "git"],
+    "version_args": ["--version"],
+    "search_directories": [
+      "C:\\Program Files\\Git",
+      "C:\\Program Files (x86)\\Git"
+    ],
+    "download_url": "https://git-scm.com/downloads"
+  }
+}

@@ -1,0 +1,3 @@
+# eSim Tool Manager
+# No external Python dependencies are required.
+# The project uses Python's standard library.

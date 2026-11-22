@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# eSim Tool Manager - local configuration and runtime files
+config/user_paths.json
+logs/*
+!logs/.gitkeep
