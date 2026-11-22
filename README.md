@@ -176,6 +176,29 @@ The CLI provides an option to view recent application logs.
 
 See [Design Document](docs/design_document.md) for the architecture, objectives, implementation scope, testing and future improvements.
 
+## 📸 Project Screenshots
+
+### 1. System & Tool Status
+![System and Tool Status](screenshots/01_system_tool_status.png)
+
+### 2. Tool Version Report
+![Tool Version Report](screenshots/02_version_report.png)
+
+### 3. Dependency & Readiness Report
+![Dependency and Readiness Report](screenshots/03_readiness_report.png)
+
+### 4. Installation Guide
+![Installation Guide](screenshots/04_installation_guide.png)
+
+### 5. Manual Tool Path Configuration
+![Manual Path Configuration](screenshots/05_manual_path_configuration.png)
+
+### 6. Application Logs
+![Application Logs](screenshots/06_application_logs.png)
+
+### 7. Automated Tests
+![Automated Tests](screenshots/07_automated_tests.png)
+
 ## Project Purpose
 
 This project was developed as a prototype for the FOSSEE eSim Internship Task 5 – Tool Manager, focusing on automation, configuration management, tool detection and dependency readiness assessment.
